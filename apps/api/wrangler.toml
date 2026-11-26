@@ -1,0 +1,10 @@
+name = "jarvis-api"
+main = "src/index.ts"
+compatibility_date = "2025-03-01"
+
+[vars]
+ENVIRONMENT = "development"
+USER_TIMEZONE = "Asia/Kolkata"
+GEMINI_DEFAULT_MODEL = "gemini-3.5-flash-lite"
+GEMINI_FALLBACK_MODEL = "gemini-3.8-flash"
+GROQ_WHISPER_MODEL = "whisper-large-v3-turbo"

@@ -1,0 +1,14 @@
+{
+  "name": "jarvis-monorepo",
+  "private": true,
+  "packageManager": "pnpm@12.23.0",
+  "scripts": {
+    "dev:api": "pnpm --filter @jarvis/api dev",
+    "dev:desktop": "pnpm --filter @jarvis/desktop tauri dev",
+    "db:generate": "pnpm --filter @jarvis/api db:generate",
+    "db:push": "pnpm --filter @jarvis/api db:push",
+    "google-auth": "node scripts/google-auth.ts",
+    "typecheck": "pnpm -r typecheck",
+    "test": "pnpm -r test"
+  }
+}
